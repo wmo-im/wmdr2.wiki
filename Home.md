@@ -1,0 +1,7 @@
+Welcome to the wmdr2 wiki!
+
+# Rational for WMDR2.0
+Use cases or user feedback stating that stuff cannot be done or only with great difficulty using WMDR1.0:
+- https://github.com/wmo-im/wmdr/issues/39 
+- Nilu/EBAS use cases
+ 
