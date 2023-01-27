@@ -1,6 +1,6 @@
 Welcome to the wmdr2 wiki!
 
-# Rational for WMDR2.0
+# Rational for WMDR2
 The standard underpinning WMDR1.0 is ISO 19156:2011/OGC O&M. This standard is superseded by ISO19156:2022/OGC OMS. It is not impossible to continue with O&M for now, but it is unclear, how long the relevant XSD for O&M will still be maintained. Moreover, it is poor practice to rely on a canceled standard for an international exchange format.
 
 
