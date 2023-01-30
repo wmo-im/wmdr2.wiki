@@ -16,6 +16,7 @@ WMDR was approved in 2015 and has been in use by WMO OSCAR/Surface since its lau
 
 ## Issues with WMDR 1.0
 
+### Model
 - supports one schedule, which leads to confusion and does not permit to distinguish between schedule of observation, schedule for national reporting and schedule or international reporting
   - https://github.com/wmo-im/wmdr/issues/39
   - https://github.com/wmo-im/wmdr/issues/48
@@ -32,7 +33,7 @@ WMDR was approved in 2015 and has been in use by WMO OSCAR/Surface since its lau
 - The element `officialStatus`, presently under 'Reporting' in WMDR1.0 is inconsistent with WMDS element 5-14 (ObservationStatus). A solution has been proposed by the former TT-WMD to create an element observationStatus under 'Deployment' of type ObservationStatusType (existing http://codes.wmo.int/wmdr/ObservationStatus) but this also requires a change of the model
   - https://github.com/wmo-im/wmdr/issues/31
 
-## Representation
+### Representation
 
 The current WMDR1.0 specification is modeled using UML with a resulting W3C XML Schema (XSD).  WMDR1.0 documents are realized using eXtensible Markup Language (XML).
 
