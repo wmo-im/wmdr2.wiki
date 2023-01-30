@@ -37,7 +37,14 @@ WMDR was approved in 2015 and has been in use by WMO OSCAR/Surface since its lau
 
 The current WMDR1.0 specification is modeled using UML with a resulting W3C XML Schema (XSD).  WMDR1.0 documents are realized using eXtensible Markup Language (XML).
 
-Current international standards, industry best practices and technologies have moved to JavaScript Object Notation (JSON) as a representation.  JSON is compact/less verbose and the lingua franca for current software development in web and mobile applications.
+Current international standards, industry best practices and technologies have moved to JavaScript Object Notation (JSON) as a representation.  JSON is compact/less verbose and the lingua franca for current software development in web and mobile applications.  Contrary to XML, JSON is extensible by default (allows for 'foreign' members/additional object properties).
+
+## Opportunities
+
+To lower the barrier to WMDR implementation, the following opportunities exist:
+
+- implement a GeoJSON representation of WMDR 1.x for review and evaluation
+- provide a crosswalk / gap analysis
 
 
 ## Next steps
