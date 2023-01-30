@@ -8,9 +8,11 @@ This document provides a current status, issues and opportunities for WMDR.
 
 WMDR was approved in 2015 and has been in use by WMO OSCAR/Surface since its launch in 2016.
 
-TODO Jorg: provide summary of current uptake / metrics
+- TODO Jorg: provide summary of current uptake / metrics (12 months should be enough)
+  - how many are using the M2M API?
+  - how many are downloading WMDR as XML?
 
-TODO Tom/Thinesh: TT-WT survey results
+- TODO Tom/Thinesh: TT-WT survey results
 
 ## Issues with WMDR 1.0
 
@@ -32,7 +34,9 @@ TODO Tom/Thinesh: TT-WT survey results
 
 ## Representation
 
-The current WMDR1.0 specification is modelled using UML with a resulting W3C XML Schema (XSD).  WMDR1.0 documents are realized using eXtensible Markup Language (XML).
+The current WMDR1.0 specification is modeled using UML with a resulting W3C XML Schema (XSD).  WMDR1.0 documents are realized using eXtensible Markup Language (XML).
+
+Current international standards, industry best practices and technologies have moved to JavaScript Object Notation (JSON) as a representation.  JSON is compact/less verbose and the lingua franca for current software development in web and mobile applications.
 
 
 ## Next steps
