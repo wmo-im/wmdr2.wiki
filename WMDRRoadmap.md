@@ -14,7 +14,7 @@ and was approved as part of the
 
 ![image](https://user-images.githubusercontent.com/34302947/215817554-016cc816-932d-4c36-ace5-eaf8158bc948.png)
 
-Figure 1
+Figure 1 (courtesy of Franziska Stürzl, Lucia Cappelletti)
 
 
 - TODO Jorg: provide summary of current uptake / metrics (12 months should be enough)
