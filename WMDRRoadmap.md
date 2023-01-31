@@ -35,18 +35,25 @@ WMDR was approved in 2015 and has been in use by WMO OSCAR/Surface since its lau
 
 ### Representation
 
-The current WMDR1.0 specification is modeled using UML with a resulting W3C XML Schema (XSD).  WMDR1.0 documents are realized using eXtensible Markup Language (XML).
+The current WMDR1.0 specification is modeled using UML with a resulting W3C XML Schema (XSD).  WMDR1.0 documents are realized using eXtensible Markup Language (XML).  The XML representation of WMDR 1.0 is very complex with numerous levels of nesting.  This has proven difficult and confusing to understand/learn, as well as implement (parsers, encoders, etc.) by data producers and downstream applications.
 
 Current international standards, industry best practices and technologies have moved to JavaScript Object Notation (JSON) as a representation.  JSON is compact/less verbose and the lingua franca for current software development in web and mobile applications.  Contrary to XML, JSON is extensible by default (allows for 'foreign' members/additional object properties).
 
+The standard underpinning of WMDR1.0 is ISO 19156:2011 (OGC Observations and Measurements), which is superseded by ISO19156:2022 (OGC Observations, Measurements and Samples).  It is not impossible to continue with O&M for now, but it is unclear how long the relevant XSD for OM will be. Moreover, it is poor practice to rely on a superseded standard for an international exchange encodings.
+
 ## Opportunities
 
-To lower the barrier to WMDR implementation, the following opportunities exist:
-
-- implement a GeoJSON representation of WMDR 1.x for review and evaluation
-- provide a crosswalk / gap analysis
+To lower the barrier to WMDR implementation, we propose to implement a GeoJSON representation of WMDR 1.x for review/assessment/evaluation/gap analysis, in support of OSCAR/Surface nextgen and WIS2 interoperability.  This will provide the opportunity to assess WMDR 1.x using the current state of the art representation.
 
 
 ## Next steps
 
-The standard underpinning WMDR1.0 is ISO 19156:2011/OGC O&M. This standard is superseded by ISO19156:2022/OGC OMS. It is not impossible to continue with O&M for now, but it is unclear, how long the relevant XSD for O&M will still be maintained. Moreover, it is poor practice to rely on a canceled standard for an international exchange format.
+- Discuss with relevant stakeholders
+  - TT-WIGOSMD
+  - OSCAR nextgen
+  - ET-Metadata/TT-WISMD
+  - WMO Secretariat
+  - SC-IMT
+  - WIS2 Architecture and Transition
+- implement and test prototype representation, gather community feedback
+- provide assessment and recommendations
