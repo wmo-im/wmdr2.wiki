@@ -1,16 +1,25 @@
 # WMDR Roadmap
 
+Authors: Tom Kralidis (Chair ET-Metadata, Jörg Klausen, co-Chair ET-Metadata)
+
 ## Overview
 
 This document provides a current status, issues and opportunities for WMDR.
 
 ## Current status
 
-WMDR was approved in 2015 and has been in use by WMO OSCAR/Surface since its launch in 2016.
+WMDR implements the [WIGOS Metadata Standard](https://library.wmo.int/index.php?lvl=notice_display&id=19925#.X7J1UtNKi3I)
+and was approved as part of the 
+[Manual on Codes, Volume I.3 Part D – Representations derived from data models, Chapter FM 241: WMDR](https://library.wmo.int/index.php?lvl=notice_display&id=19508#.X7J48NNKi3J) in 2015. It has been in use by WMO OSCAR/Surface since its launch in 2016. Specifically, OSCAR/Surface offers an API endpoint to upload WMDR-compliant XML files and allows users to download station reports as WMDR-compliant XML files. Figure 1 shows the number of XML files uploaded through the API. The statistics on the downloads of XML files via OSCAR/Surface and/or the dedicated OAI-PMH provider is rather limited (no extended web logs available). 
+
+![image](https://user-images.githubusercontent.com/34302947/215817554-016cc816-932d-4c36-ace5-eaf8158bc948.png)
+
+Figure 1
+
 
 - TODO Jorg: provide summary of current uptake / metrics (12 months should be enough)
-  - how many are using the M2M API?
-  - how many are downloading WMDR as XML?
+  - how many are using the M2M API? (breakdown of numbers by NMHSs and DCs)
+  - how many are downloading WMDR as XML? (explore whatever is around)
 
 - TODO Tom/Thinesh: TT-WT survey results
 
@@ -39,7 +48,7 @@ The current WMDR1.0 specification is modeled using UML with a resulting W3C XML 
 
 Current international standards, industry best practices and technologies have moved to JavaScript Object Notation (JSON) as a representation.  JSON is compact/less verbose and the lingua franca for current software development in web and mobile applications.  Contrary to XML, JSON is extensible by default (allows for 'foreign' members/additional object properties).
 
-The standard underpinning of WMDR1.0 is ISO 19156:2011 (OGC Observations and Measurements), which is superseded by ISO19156:2022 (OGC Observations, Measurements and Samples).  It is not impossible to continue with OM for now, but it is unclear how long the relevant XSD for OM will be. Moreover, it is poor practice to rely on a superseded standard for an international exchange encodings.
+The standard underpinning of WMDR1.0 is ISO 19156:2011 (OGC Observations and Measurements), which is superseded by ISO19156:2022 (OGC Observations, Measurements and Samples).  It is not impossible to continue with OM for now, but it is unclear how long the relevant XSD for OM will be maintained. Moreover, it is poor practice to rely on a superseded standard for an international exchange encodings.
 
 ## Opportunities
 
