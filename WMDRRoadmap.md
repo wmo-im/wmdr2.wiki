@@ -39,11 +39,11 @@ The current WMDR1.0 specification is modeled using UML with a resulting W3C XML 
 
 Current international standards, industry best practices and technologies have moved to JavaScript Object Notation (JSON) as a representation.  JSON is compact/less verbose and the lingua franca for current software development in web and mobile applications.  Contrary to XML, JSON is extensible by default (allows for 'foreign' members/additional object properties).
 
-The standard underpinning of WMDR1.0 is ISO 19156:2011 (OGC Observations and Measurements), which is superseded by ISO19156:2022 (OGC Observations, Measurements and Samples).  It is not impossible to continue with O&M for now, but it is unclear how long the relevant XSD for OM will be. Moreover, it is poor practice to rely on a superseded standard for an international exchange encodings.
+The standard underpinning of WMDR1.0 is ISO 19156:2011 (OGC Observations and Measurements), which is superseded by ISO19156:2022 (OGC Observations, Measurements and Samples).  It is not impossible to continue with OM for now, but it is unclear how long the relevant XSD for OM will be. Moreover, it is poor practice to rely on a superseded standard for an international exchange encodings.
 
 ## Opportunities
 
-To lower the barrier to WMDR implementation, we propose to implement a GeoJSON representation of WMDR 1.x for review/assessment/evaluation/gap analysis, in support of OSCAR/Surface nextgen and WIS2 interoperability.  This will provide the opportunity to assess WMDR 1.x using the current state of the art representation.
+To lower the barrier to WMDR implementation, we propose an interim step of implementing an optional GeoJSON representation of WMDR 1.x in support of OSCAR/Surface nextgen and WIS2 interoperability.  WMO-No. 1192 and the WMDR code tables will not be impacted.  Implementing WMDR 1.0 in GeoJSON will simplify the representation and guide future development in the context of current technology best practices.  Putting forth this approach will allow for iterative evolution of WMDR without breaking backwards compatibility for users.
 
 
 ## Next steps
