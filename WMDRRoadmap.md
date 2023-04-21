@@ -52,6 +52,8 @@ Figure 2 (courtesy of Lucia Cappelletti)
   - https://github.com/wmo-im/wmdr/issues/15
 - The possibilities for extensions are not well defined and should be reviewed.
   - https://github.com/wmo-im/wmdr/issues/8
+- Issues with element 'Exposure of instrument', as well as concept of 'Deployment'
+  - https://github.com/wmo-im/wmdr/issues/55
 
 ### Representation
 
