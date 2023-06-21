@@ -6,7 +6,7 @@ Authors: Tom Kralidis (Chair ET-Metadata, Jörg Klausen, co-Chair ET-Metadata)
 
 This document provides a current status, issues and opportunities for WMDR.
 
-## Brief Summary with Rationale for options and changes
+## Brief rationale for changes
 ...include options with tradeoffs
 
 ## Current status
