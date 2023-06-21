@@ -6,6 +6,9 @@ Authors: Tom Kralidis (Chair ET-Metadata, Jörg Klausen, co-Chair ET-Metadata)
 
 This document provides a current status, issues and opportunities for WMDR.
 
+## Brief Summary of Rationale
+...include options with tradeoffs
+
 ## Current status
 
 WMDR implements the [WIGOS Metadata Standard](https://library.wmo.int/index.php?lvl=notice_display&id=19925#.X7J1UtNKi3I)
