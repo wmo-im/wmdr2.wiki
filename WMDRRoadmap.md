@@ -72,16 +72,16 @@ To lower the barrier to WMDR implementation, we propose an interim step of imple
 
 
 ## Next steps
-
 - Discuss with relevant stakeholders
   - TT-WIGOSMD
-  - ET-WT
-  - OSCAR nextgen
+  - ET-WTR
+  - OSCAR NextGen
   - ET-Metadata
     - TT-WISMD
     - TT-CDM
   - WMO Secretariat
   - SC-IMT
   - WIS2 Architecture and Transition
+- Write a concept note for INFCOM-3 with rationale, overview of types of changes and transition plan
 - implement and test prototype representation, gather community feedback
 - provide assessment and recommendations
