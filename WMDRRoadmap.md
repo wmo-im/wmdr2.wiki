@@ -75,6 +75,7 @@ To lower the barrier to WMDR implementation, we propose an interim step of imple
 
 - Discuss with relevant stakeholders
   - TT-WIGOSMD
+  - ET-WT
   - OSCAR nextgen
   - ET-Metadata
     - TT-WISMD
