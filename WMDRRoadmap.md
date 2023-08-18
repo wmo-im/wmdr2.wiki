@@ -1,6 +1,10 @@
 # WMDR Roadmap
 
-Authors: Tom Kralidis (Chair ET-Metadata, Jörg Klausen, co-Chair ET-Metadata)
+Authors: Tom Kralidis (Chair ET-Metadata, Chair TT-WISMD), Jörg Klausen (co-Chair ET-Metadata, Chair TT-WIGOSMD, Chair ET-ACDM)
+
+## Stakeholders
+As per the WIGOS Manual, all Members are required to document their surface-based assets used for international exchange of data in OSCAR/Surface. In addition, the space-based segment operated by Members and multi-lateral organizations is also in scope for the WIGOS metadata standard. The list of stakeholders is extensive and includes inter alia the organizations and bodies represented by members of the TT-WIGOSMD, TT-CDM, TT-WIS, ET-ACDM, WIGOS RRR (OSCAR/Requirements and OSCAR/Space).
+
 
 ## Overview
 
